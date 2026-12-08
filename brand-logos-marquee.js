@@ -165,7 +165,7 @@
             <circle cx="50" cy="50" r="47" fill="none" stroke="#e20001" stroke-width="2" stroke-dasharray="8 6" class="glm-rotating-ring-element" style="transform-origin: center; stroke: #e20001 !important; fill: none !important;"></circle>
           </svg>
           <!-- Real logo.png image (3D depth: translateZ(25px)) -->
-          <img src="./logo.png" style="width: 85%; height: auto; z-index: 2; transform: translateZ(25px); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.06)); object-fit: contain;">
+          <img src="./logo.png" alt="Global Logic Media Logo" width="503" height="496" decoding="async" style="width: 85%; height: auto; z-index: 2; transform: translateZ(25px); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.06)); object-fit: contain;">
         </div>
       </div>
     `;

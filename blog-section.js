@@ -222,9 +222,9 @@
       const top3 = allBlogs.slice(0, 3);
 
       let cardsHtml = top3.map(blog => `
-          <a href="./blog.html" class="glb-home-blog-card">
+          <a href="/blog" class="glb-home-blog-card">
               <div class="glb-home-blog-img-wrap">
-                  <img src="${safeImageSrc(blog.image)}" class="glb-home-blog-img" alt="${escapeHtml(blog.title)}">
+                  <img src="${safeImageSrc(blog.image)}" class="glb-home-blog-img" alt="${escapeHtml(blog.title)}" loading="lazy" decoding="async" width="600" height="360">
               </div>
               <div class="glb-home-blog-content">
                   <div class="glb-home-blog-meta">
@@ -249,7 +249,7 @@
             ${cardsHtml}
           </div>
           <div class="glb-home-blogs-btn-wrapper">
-            <a href="./blog.html" class="glb-home-blogs-btn">View All Articles &rarr;</a>
+            <a href="/blog" class="glb-home-blogs-btn">View All Articles &rarr;</a>
           </div>
         </div>
       `;

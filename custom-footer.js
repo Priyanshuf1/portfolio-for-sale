@@ -190,12 +190,13 @@
       <div class="glb-footer-col">
         <div class="glb-footer-heading">QUICK LINKS</div>
         <ul class="glb-footer-links">
-          <li><a href="./">Home</a></li>
-          <li><a href="./#about-me">About Us</a></li>
-          <li><a href="./#services">Service</a></li>
-          <li><a href="./#glb-location">Contact Us</a></li>
-          <li><a href="privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#about-me">About Us</a></li>
+          <li><a href="/#services">Service</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/#glb-location">Contact Us</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms & Conditions</a></li>
         </ul>
       </div>
 
@@ -229,11 +230,11 @@
     </div>
     
     <div class="glb-footer-bottom">
-      <div>&copy; 2025 Global Logic Media. All rights reserved.</div>
+      <div>&copy; 2026 Global Logic Media. All rights reserved.</div>
       <div class="glb-footer-legal-bar">
-        <a href="privacy-policy.html" class="glb-footer-legal-link">Privacy Policy</a>
+        <a href="/privacy-policy" class="glb-footer-legal-link">Privacy Policy</a>
         <span style="color: #d1d5db; font-size: 10px;">•</span>
-        <a href="terms.html" class="glb-footer-legal-link">Terms & Conditions</a>
+        <a href="/terms" class="glb-footer-legal-link">Terms & Conditions</a>
       </div>
     </div>
   `;

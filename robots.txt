@@ -1,3 +1,16 @@
 User-agent: *
 Allow: /
+Disallow: /card
+Disallow: /parent
+Disallow: /instagram
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://www.globallogicmedia.com/sitemap.xml
